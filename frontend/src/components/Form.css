@@ -1,0 +1,25 @@
+.Form-submit-button{
+    padding:12px 24px 12px 24px;
+    border: 0px;
+    background-color: #7b51faff;
+    border-radius:10px ;
+    margin: 0 12px 0 12px;
+    color: white;
+}
+
+.Form-input{
+    padding:12px;
+    border: 0px;
+    background-color: #d5c9f8;
+    width: 300px;
+    border-radius:10px;
+    margin: 0 12px 0 12px;
+}
+
+.Form-input::placeholder{
+    color: white;
+}
+
+.Form-wrapper{
+    margin-bottom: 80px;
+}
